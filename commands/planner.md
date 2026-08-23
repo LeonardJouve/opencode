@@ -1,6 +1,6 @@
 ---
-description: Plan a task with the planner agent.
+description: Plan a task using the Superpowers writing-plans workflow.
 agent: planner
 ---
 
-Create an implementation plan for: $ARGUMENTS
+Use `/writing-plans` to create an implementation plan for: $ARGUMENTS

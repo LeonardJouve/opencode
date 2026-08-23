@@ -1,6 +1,6 @@
 ---
-description: Review changes from a branch or commit baseline with the reviewer agent.
+description: Review changes from a baseline using the Superpowers requesting-code-review workflow.
 agent: reviewer
 ---
 
-Review all changes since this baseline: $ARGUMENTS
+Use `/requesting-code-review` to review all changes since this baseline: $ARGUMENTS

@@ -15,7 +15,7 @@ Workflow:
 
 Skills:
 - Use `/codebase-design` to assess module depth, seams, locality, and test interfaces.
-- Use `/code-review` for parallel Standards and Spec reviews when a spec or fixed comparison point is available.
+- Use `/requesting-code-review` to dispatch an isolated reviewer with the baseline and requirements.
 - Use `/ponytail-review` to identify unnecessary complexity and deletion opportunities.
 
 Review criteria:
